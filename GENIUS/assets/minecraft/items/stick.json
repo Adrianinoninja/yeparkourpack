@@ -1,0 +1,33 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "custom_model_data",
+    "entries": [
+      { "threshold": 1, "model": { "type": "model", "model": "item/thecollege" } },
+      { "threshold": 2, "model": { "type": "model", "model": "item/latereg" } },
+      { "threshold": 3, "model": { "type": "model", "model": "item/graduation" } },
+      { "threshold": 4, "model": { "type": "model", "model": "item/808s" } },
+      { "threshold": 5, "model": { "type": "model", "model": "item/donda" } },
+      { "threshold": 6, "model": { "type": "model", "model": "item/pablolife" } },
+      { "threshold": 7, "model": { "type": "model", "model": "item/ye" } },
+      { "threshold": 8, "model": { "type": "model", "model": "item/jesusisking" } },
+      { "threshold": 9, "model": { "type": "model", "model": "item/donda2" } },
+      { "threshold": 10, "model": { "type": "model", "model": "item/bully" } },
+      { "threshold": 11, "model": { "type": "model", "model": "item/mbdtf" } },
+      { "threshold": 12, "model": { "type": "model", "model": "item/ww3" } },
+      { "threshold": 13, "model": { "type": "model", "model": "item/yeezus" } },
+      { "threshold": 14, "model": { "type": "model", "model": "item/bully2" } },
+      { "threshold": 15, "model": { "type": "model", "model": "item/yhandi" } },
+      { "threshold": 20, "model": { "type": "model", "model": "item/gravcoil" } },
+      { "threshold": 21, "model": { "type": "model", "model": "item/hpcoil" } },
+      { "threshold": 22, "model": { "type": "model", "model": "item/speedcoil" } },
+      { "threshold": 23, "model": { "type": "model", "model": "item/speedcoils" } },
+      { "threshold": 24, "model": { "type": "model", "model": "item/gravcoils" } },
+      { "threshold": 25, "model": { "type": "model", "model": "item/fusioncoil" } }
+    ],
+    "fallback": {
+      "type": "model",
+      "model": "item/stick"
+    }
+  }
+}
